@@ -19,8 +19,6 @@ VRChat向けUnity Editorツールの、VCC・ALCOM向け配布用リポジトリ
 
 Unityの `Tools → MojiHairpinMaker-kun` を開き、BOOTHの購入者向けZIPに入っている安定版のアンロックコードを入力してください。プレリリースから更新した場合も、安定版の初回に入力します。操作方法は[マニュアル](https://arcaia-net.github.io/mojihairpinmaker-kun-vpm/manual/)をご覧ください。
 
-過去のプレリリースへ切り替える場合は、[プレリリース切替用の一覧](https://arcaia-net.github.io/mojihairpinmaker-kun-vpm/prerelease.json)を追加し、アプリでプレリリース表示を有効にしてください。
-
 本体の利用条件は、製品パッケージに同梱する利用条件をご確認ください。フォント・シェーダー・アバター等には、それぞれの利用条件が適用されます。
 
 不具合報告・お問い合わせは、BOOTHのメッセージ機能または `contact@kaitsurumi.com` へお願いします。

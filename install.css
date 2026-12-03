@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 44rem;
+  margin: 4rem auto;
+  padding-inline: 1.25rem;
+}
+
+h1 {
+  border-block-start: 4px solid #e55a9b;
+  padding-block-start: 1rem;
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+}
+
+.install {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  border-radius: 0.4rem;
+  background: #9d205d;
+  color: #fff;
+  font-weight: 700;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-block-start: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+section {
+  margin-block: 2rem;
+}

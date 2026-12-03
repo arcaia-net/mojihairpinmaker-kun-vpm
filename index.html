@@ -4,46 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MojiHairpinMaker-kun 導入ページ</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      font-family: system-ui, sans-serif;
-      line-height: 1.6;
-    }
-
-    main {
-      max-width: 44rem;
-      margin: 4rem auto;
-      padding-inline: 1.25rem;
-    }
-
-    h1 {
-      border-block-start: 4px solid #e55a9b;
-      padding-block-start: 1rem;
-      font-size: clamp(1.5rem, 5vw, 2.25rem);
-    }
-
-    .install {
-      display: inline-block;
-      padding: 0.65rem 1rem;
-      border-radius: 0.4rem;
-      background: #9d205d;
-      color: #fff;
-      font-weight: 700;
-    }
-
-    input {
-      box-sizing: border-box;
-      width: 100%;
-      margin-block-start: 0.25rem;
-      padding: 0.5rem;
-      font: inherit;
-    }
-
-    section {
-      margin-block: 2rem;
-    }
-  </style>
+  <link rel="stylesheet" href="install.css">
 </head>
 <body>
   <main>
@@ -57,13 +18,6 @@
       <label for="stable-url">安定版一覧のURL</label>
       <input id="stable-url" type="url" value="https://arcaia-net.github.io/mojihairpinmaker-kun-vpm/index.json" readonly>
       <p><a href="manual/">マニュアル</a></p>
-    </section>
-    <section id="prerelease">
-      <h2>支援者向けプレリリースを使う</h2>
-      <p>プレリリース切替用の一覧を追加したら、アプリでプレリリース表示を有効にし、版を選んでください。使用する版に対応するアンロックコードが必要です。</p>
-      <p><a href="vcc://vpm/addRepo?url=https%3A%2F%2Farcaia-net.github.io%2Fmojihairpinmaker-kun-vpm%2Fprerelease.json">プレリリース切替用の一覧をVCC／ALCOMに追加</a></p>
-      <label for="prerelease-url">プレリリース切替用一覧のURL</label>
-      <input id="prerelease-url" type="url" value="https://arcaia-net.github.io/mojihairpinmaker-kun-vpm/prerelease.json" readonly>
     </section>
   </main>
 </body>
