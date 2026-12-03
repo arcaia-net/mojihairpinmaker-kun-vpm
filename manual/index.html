@@ -22,12 +22,98 @@
       padding-block-start: 1rem;
       font-size: clamp(1.5rem, 4vw, 2rem);
     }
+
+    h1 span {
+      white-space: nowrap;
+    }
+
+    h2 {
+      margin-block-start: 2rem;
+    }
+
+    li + li {
+      margin-block-start: 0.45rem;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>MojiHairpinMaker-kun マニュアル</h1>
-    <p>準備中です。</p>
+    <h1>MojiHairpinMaker-kun <span>マニュアル</span></h1>
+    <p>Unityで好きな文字を3Dのヘアピンにして、VRChatのアバターに取り付けるツールです。</p>
+    <nav aria-label="目次">
+      <ul>
+        <li><a href="#install">導入と初回アンロック</a></li>
+        <li><a href="#generate">ヘアピンを作る</a></li>
+        <li><a href="#avatar">アバターに付ける</a></li>
+        <li><a href="#profile">設定を保存・読み込む</a></li>
+        <li><a href="#update">更新とプレリリース</a></li>
+        <li><a href="#help">うまくいかないとき</a></li>
+      </ul>
+    </nav>
+
+    <section id="install">
+      <h2>導入と初回アンロック</h2>
+      <p>Windows 11、Unity 2022.3.22f1に対応しています。VCCまたはALCOMで管理しているVRChatのアバタープロジェクトを使います。</p>
+      <p>V1をご利用の場合は、既存の生成物と設定を保管し、V1のツールをプロジェクトから外してからV2を追加することをおすすめします。</p>
+      <ol>
+        <li>BOOTHの購入履歴またはライブラリから購入者向けZIPをダウンロードして展開します。</li>
+        <li><a href="../">VPM導入ページ</a>を開き、「安定版をVCC／ALCOMに追加」を押します。アプリが開いたら、一覧の追加を確認します。</li>
+        <li>VCCまたはALCOMで対象プロジェクトの管理画面を開き、<strong>MojiHairpinMaker-kun</strong>を追加します。</li>
+        <li>Unityでプロジェクトを開き、<strong>Tools → MojiHairpinMaker-kun</strong>を選びます。</li>
+        <li><code>アンロックコード.txt</code>をメモ帳で開き、<kbd>Ctrl</kbd>+<kbd>A</kbd>、<kbd>Ctrl</kbd>+<kbd>C</kbd>で全文をコピーして、Unityのアンロック画面に貼り付けます。</li>
+      </ol>
+      <p>アプリが開かない場合は、導入ページに表示している安定版一覧のURLをコピーし、VCCの <strong>Settings → Packages → Add Repository</strong> またはALCOMのリポジトリ追加画面に貼り付けます。</p>
+    </section>
+
+    <section id="generate">
+      <h2>ヘアピンを作る</h2>
+      <ol>
+        <li>「文字設定」で文字を入力します。改行で複数行にできます。「フォント設定」で書体とスタイルを選びます。</li>
+        <li>文字の大きさ・間隔・厚み・色を調整します。「ベース設定」では、ベースの有無、形、色、余白などを変更できます。</li>
+        <li>「シェーダー設定」で使用するシェーダーを選びます。初期設定のlilToonがプロジェクトに入っていない場合は、Standardでも生成できます。</li>
+        <li>「プレビューを更新」で形状、色、厚みを確認します。プレビューの描画にはStandardを使用します。選択したシェーダーの見え方は生成後に確認できます。</li>
+        <li>「生成」を押します。Prefabだけ保存したい場合は、「配置設定」の「ヒエラルキーへ配置」を先にオフにします。</li>
+      </ol>
+      <p>生成後は「保存先を開く」で、Projectタブの生成フォルダを選択できます。初期の保存先は <code>Assets/MojiHairpinMaker-kun/Generated</code> です。生成フォルダの直下にPrefabと設定JSONが入り、FBX・Mesh・マテリアルは <code>Data</code> にまとまります。</p>
+      <p>フォントを増やすには「フォントのインポート (TTF/OTFのみ)」からファイルを選びます。使用したい文字を収録し、目的の用途に利用できるフォントを選んでください。</p>
+    </section>
+
+    <section id="avatar">
+      <h2>アバターに付ける</h2>
+      <ol>
+        <li>シーンにアバターを置きます。「ヒエラルキーへ配置」「アバターへ配置」をオンにして、対象アバターを指定します。</li>
+        <li>生成したヘアピンをHierarchyで選択し、Sceneビューで頭の好みの位置に動かします。</li>
+      </ol>
+      <p>Modular Avatarがある環境では、Headに追従するように設定します。Modular Avatarがない場合はアバターの配下に配置されるので、頭の動きに追従させるにはHierarchyでHeadボーンの子へ移動して位置と向きを調整します。</p>
+      <p>保存したヘアピンを再利用するときは、生成フォルダ直下のPrefabをHierarchyへドラッグします。</p>
+    </section>
+
+    <section id="profile">
+      <h2>設定を保存・読み込む</h2>
+      <p>「プロファイル設定」を開き、「プロファイルを保存」で現在の設定をJSONとして保存します。再編集するときは「プロファイルをインポート」でそのJSONを選ぶか、「プロファイル」欄にJSONを割り当てて「読み込む」を押します。生成時に保存された設定JSONも読み込めます。</p>
+      <p>別のプロジェクトで追加フォントを使った設定を読み込む場合は、先に同じフォントファイルをインポートします。配置するアバターは読み込み後に指定します。読み込んだ設定で出力するには「生成」を押します。</p>
+    </section>
+
+    <section id="update">
+      <h2>更新とプレリリース</h2>
+      <p>VCCまたはALCOMのプロジェクト管理画面から更新します。安定版一覧を登録している場合は、同じ一覧から次の安定版を選べます。</p>
+      <p>支援者向けプレリリースを使う場合は、<a href="../#prerelease">導入ページのプレリリース案内</a>から切替用の一覧を追加し、アプリでプレリリース表示を有効にして対象版を選びます。アンロックには、使う版に対応する購入者向けコードを入力します。安定版へ戻すときも、バージョン欄で使いたい安定版を選びます。</p>
+    </section>
+
+    <section id="help">
+      <h2>うまくいかないとき</h2>
+      <ul>
+        <li><strong>一覧を追加できない</strong>場合は、導入ページの一覧URLを使ってVCCまたはALCOMに手動で追加します。</li>
+        <li><strong>アンロックできない</strong>場合は、利用する版のコードか確認し、<code>アンロックコード.txt</code>の全文をコピーし直します。</li>
+        <li><strong>生成を押せない</strong>場合は、ボタン付近の案内を確認します。シェーダーが見つからない場合は導入済みのものを選び、文字の字形がない場合はその文字を収録するフォントに切り替えます。</li>
+        <li><strong>キャンセルを押しても処理が続く</strong>場合は、処理が区切りまで進むのを待ちます。Unityを強制終了する場合、未保存のシーン変更が失われる可能性があります。再起動後は、生成の完了を確認できなかった出力を使わず、改めて生成してください。</li>
+      </ul>
+      <p>お問い合わせはBOOTHのメッセージ機能、または <a href="mailto:contact@kaitsurumi.com">contact@kaitsurumi.com</a> へお願いします。利用中のツールの版、Unityの版、操作手順、表示されたエラーを添えてください。</p>
+    </section>
   </main>
 </body>
 </html>
