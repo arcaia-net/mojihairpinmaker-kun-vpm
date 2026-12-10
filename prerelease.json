@@ -100,6 +100,25 @@
           },
           "url": "https://github.com/arcaia-net/mojihairpinmaker-kun-vpm/releases/download/v2.0.0/com.mojihairpinmaker.editor-2.0.0.zip",
           "zipSHA256": "ff20b31f7ce72049b6b32f6bc5932dc0524d03bdd811074f6efaa7c9dc703d5c"
+        },
+        "2.1.0-prerelease.1": {
+          "name": "com.mojihairpinmaker.editor",
+          "version": "2.1.0-prerelease.1",
+          "displayName": "MojiHairpinMaker-kun",
+          "description": "Unity Editorで文字ヘアピンを生成・保存するツール。",
+          "unity": "2022.3",
+          "license": "SEE LICENSE IN LICENSE.md",
+          "author": {
+            "name": "Arcaia",
+            "email": "58384635+arcaia-net@users.noreply.github.com",
+            "url": "https://github.com/arcaia-net"
+          },
+          "vpmDependencies": {},
+          "dependencies": {
+            "com.unity.formats.fbx": "4.2.1"
+          },
+          "url": "https://github.com/arcaia-net/mojihairpinmaker-kun-vpm/releases/download/v2.1.0-prerelease.1/com.mojihairpinmaker.editor-2.1.0-prerelease.1.zip",
+          "zipSHA256": "35c468bba2fee997e4ff4128c52d002f0b09c7fc4aed1d177c926e6dfacb2d93"
         }
       }
     }
