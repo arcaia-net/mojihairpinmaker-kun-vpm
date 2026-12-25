@@ -4,7 +4,7 @@ VRChat向けUnity Editorツールの、VCC・ALCOM向け配布用リポジトリ
 
 ## 配布状況
 
-安定版 `2.0.0` の導入・更新は、安定版専用の一覧から行えます。[2.0.0のリリース](https://github.com/arcaia-net/mojihairpinmaker-kun-vpm/releases/tag/v2.0.0)
+安定版 `2.1.0` の導入・更新は、安定版専用の一覧から行えます。[2.1.0のリリース](https://github.com/arcaia-net/mojihairpinmaker-kun-vpm/releases/tag/v2.1.0)
 
 ## 対応環境
 
